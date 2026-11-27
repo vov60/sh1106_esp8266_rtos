@@ -1,4 +1,5 @@
-ESP32 U8G2 library support
+esp8266
+U8G2 library support
 There is  open source library called u8g2 that can be found on Github here:
 https://github.com/olikraus/u8g2
 
